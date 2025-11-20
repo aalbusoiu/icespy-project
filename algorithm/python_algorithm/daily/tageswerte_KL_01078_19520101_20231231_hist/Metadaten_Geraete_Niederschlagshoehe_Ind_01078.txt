@@ -1,0 +1,6 @@
+Stations_ID;Stationsname;Geo. Laenge [Grad];Geo. Breite [Grad];Stationshoehe [m];Geberhoehe ueber Grund [m];Von_Datum;Bis_Datum;Geraetetyp Name;Messverfahren;eor;
+1078;Düsseldorf;6.77;51.3;37;1;19921006;20050331;NG 200;Niederschlagsdauer, -menge, elektr.;eor;
+1078;Düsseldorf;6.77;51.3;37;1;19941110;20050331;Niederschlags-Detektor;Niederschlagsdauer, elektr.;eor;
+1078;Düsseldorf;6.77;51.3;37;1;20050401;20060202;Niederschlagswächter;Niederschlagsdauer, elektr.;eor;
+1078;Düsseldorf;6.77;51.3;36.6;1;20060203;20240328;Niederschlagswächter;Niederschlagsdauer, elektr.;eor;
+generiert: 03.04.2024 --  Deutscher Wetterdienst  --

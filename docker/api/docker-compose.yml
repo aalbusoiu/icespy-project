@@ -1,0 +1,12 @@
+services:
+  smart_winterservice:
+    restart: always
+    build:
+      context: ../../algorithm/pipeline
+      dockerfile: Dockerfile
+    ports:
+      - "8000:8000"
+    environment:
+      TF_CPP_MIN_LOG_LEVEL: 2
+    volumes:
+          - ../../algorithm/pipeline:/app

@@ -1,0 +1,19 @@
+Stations_ID;Stationsname;Geo. Laenge [Grad];Geo. Breite [Grad];Stationshoehe [m];Geberhoehe ueber Grund [m];Von_Datum;Bis_Datum;Geraetetyp Name;Messverfahren;eor;
+1078;Düsseldorf;6.78;51.29;37;-.02;19860101;19921005;Erdbodenthermometer;Temperaturmessung, konv.;eor;
+1078;Düsseldorf;6.78;51.29;37;-.05;19860101;19921005;Erdbodenthermometer;Temperaturmessung, konv.;eor;
+1078;Düsseldorf;6.77;51.3;37;-.05;19921006;20060202;PT 100 (Erdboden);Temperaturmessung, elektr.;eor;
+1078;Düsseldorf;6.77;51.3;36.6;-.05;20060203;20240328;PT 100 (Erdboden);Temperaturmessung, elektr.;eor;
+1078;Düsseldorf;6.78;51.29;37;-.1;19860101;19921005;Erdbodenthermometer;Temperaturmessung, konv.;eor;
+1078;Düsseldorf;6.77;51.3;37;-.1;19921006;20060202;PT 100 (Erdboden);Temperaturmessung, elektr.;eor;
+1078;Düsseldorf;6.77;51.3;36.6;-.1;20060203;20240328;PT 100 (Erdboden);Temperaturmessung, elektr.;eor;
+1078;Düsseldorf;6.78;51.29;37;-.2;19860101;19921005;Erdbodenthermometer;Temperaturmessung, konv.;eor;
+1078;Düsseldorf;6.77;51.3;37;-.2;19921006;20060202;PT 100 (Erdboden);Temperaturmessung, elektr.;eor;
+1078;Düsseldorf;6.77;51.3;36.6;-.2;20060203;20240328;PT 100 (Erdboden);Temperaturmessung, elektr.;eor;
+1078;Düsseldorf;6.78;51.29;37;-.5;19860101;19921005;Erdboden-Tiefenthermometer;Temperaturmessung, konv.;eor;
+1078;Düsseldorf;6.77;51.3;37;-.5;19921006;20060202;PT 100 (Erdboden);Temperaturmessung, elektr.;eor;
+1078;Düsseldorf;6.77;51.3;36.6;-.5;20060203;20240328;PT 100 (Erdboden);Temperaturmessung, elektr.;eor;
+1078;Düsseldorf;6.78;51.29;37;-1;19860101;19921005;Erdboden-Tiefenthermometer;Temperaturmessung, konv.;eor;
+1078;Düsseldorf;6.77;51.3;37;-1;19921006;20060202;PT 100 (Erdboden);Temperaturmessung, elektr.;eor;
+1078;Düsseldorf;6.77;51.3;36.6;-1;20060203;20210318;PT 100 (Erdboden);Temperaturmessung, elektr.;eor;
+1078;Düsseldorf;6.77;51.3;36.6;-1;20210322;20240328;PT 100 (Erdboden);Temperaturmessung, elektr.;eor;
+generiert: 03.04.2024 --  Deutscher Wetterdienst  --

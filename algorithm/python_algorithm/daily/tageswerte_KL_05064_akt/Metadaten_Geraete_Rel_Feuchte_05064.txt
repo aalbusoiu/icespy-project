@@ -1,0 +1,4 @@
+Stations_ID;Stationsname;Geo. Laenge [Grad];Geo. Breite [Grad];Stationshoehe [m];Geberhoehe ueber Grund [m];Von_Datum;Bis_Datum;Geraetetyp Name;Messverfahren;eor;
+5064;Tönisvorst;6.44;51.29;37;2;20041201;20150921;Feuchtesonde HMP45D;Feuchtemessung, elektr.;eor;
+5064;Tönisvorst;6.44;51.29;37;2;20150922;20241204;EE33;Feuchtemessung, elektr.;eor;
+generiert: 05.12.2024 --  Deutscher Wetterdienst  --

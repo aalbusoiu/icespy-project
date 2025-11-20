@@ -1,0 +1,202 @@
+Wetter (WW);Beschreibung (WW_Text)
+-1;Wetter wurde nicht gemeldet
+0;Änderung des Bewölkungszustandes (keine Meteore oder Photometeore): Wolkenentwicklung nicht beobachtet oder nicht beobachtbar
+1;Änderung des Bewölkungszustandes (keine Meteore oder Photometeore): Wolken in Auflösung oder Rückentwicklung
+2;Änderung des Bewölkungszustandes (keine Meteore oder Photometeore): wolkenlos oder Bewölkungszustand im ganzen unverändert
+3;Änderung des Bewölkungszustandes (keine Meteore oder Photometeore): Wolken in Bildung oder Weiterentwicklung
+4;Rauch, Asche: Rückgang der horizontalen Sichtweite wegen Rauch (von Heide- oder Waldbränden, Industrieanlagen) oder Vulkanasche
+5;Trockener Dunst (Sichtweite 1 km bis < 8 km, Relative Feuchte < 80%)
+6;Staub: Trübung der Luft durch Staub (Sichtweite < 1 km), der nicht an der Station oder in deren Nähe zur Zeit der Beobachtung aufgewirbelt wurde
+7;Staub und/oder Sand, bei Schiffen, See- und Küstenstationen, Gischt an der Station: zur Zeit der Beobachtung Staub oder Sand, der an der Station oder in deren Nähe durch Wind aufgewirbelt wurde, aber kein gut entwickelter Staub-oder Sandwirbel und kein Staub- oder Sandsturm
+8;Kleintromben [Staub-, Sandwirbel, Sandteufel] (kein Staub- oder Sandsturm), gut entwickelt: an der Station oder in deren Nähe zur Zeit der Beobachtung oder in der letzten Stunde 
+9;Staub- oder Sandsturm: zur Zeit der Beobachtung im Gesichtskreis oder an der Station in der letzten Stunde
+10;Feuchter Dunst (Sichtweite 1 km bis < 8 km, Relative Feuchte >= 80%)
+11;flacher Nebel oder Eisnebel: in einzelnen Schwaden (an der Station oder in der Umgebung (<= 5 km), auf Land etwa bis in Augenhöhe, über See bis etwas 10 m Höhe)
+12;flacher Nebel oder Eisnebel: mehr oder weniger zusammenhängend (an der Station oder in der Umgebung (<= 5 km), auf Land etwa bis in Augenhöhe, über See bis etwas 10 m Höhe)
+13;Blitzentladungen [Wetterleuchten], kein Donner hörbar
+14;Niederschlag im Gesichtskreis, Fallstreifen: den Erdboden oder die Meeresoberfläche nicht erreichend
+15;Niederschlag im Gesichtskreis (in der weiteren Umgebung der Station <= 5 km): den Erdboden oder die Meeresoberfläche erreichend
+16;Niederschlag im Gesichtskreis (in der näheren Umgebung der Station <= 5 km): den Erdboden oder die Meeresoberfläche erreichend
+17;Gewitter, kein Niederschlag an der Station zur Zeit der Beobachtung
+18;Bö(en), an der Station oder im Gesichtskreis: in der letzten Stunde oder zur Zeit der Beobachtung
+19;Grosstromben [Wind- oder Wasserhosen, Tornado], an der Station oder im Gesichtskreis: in der letzten Stunde oder zur Zeit der Beobachtung
+20;Sprühregen oder Schneegriesel, nicht gefrierend (nicht zur Zeit der Beobachtung): an der Station in der letzen Stunde, kein Schauercharakter
+21;Regen, nicht gefrierend (nicht zur Zeit der Beobachtung): an der Station in der letzen Stunde, kein Schauercharakter
+22;Schnee (nicht zur Zeit der Beobachtung): an der Station in der letzen Stunde, kein Schauercharakter
+23;Schneeregen, Eiskörner (nicht zur Zeit der Beobachtung): an der Station in der letzen Stunde, kein Schauercharakter
+24;Sprühregen oder Regen, gefrierend mit Glatteisbildung (nicht zur Zeit der Beobachtung): an der Station in der letzen Stunde, kein Schauercharakter
+25;Regenschauer (nicht zur Zeit der Beobachtung): an der Station in der letzen Stunde
+26;Schneeschauer, Schneeregenschauer (nicht zur Zeit der Beobachtung): an der Station in der letzen Stunde
+27;Hagel- oder Graupelschauer [Reif- oder Frostgraupel], mit/ohne Regen- oder Schneeregen- oder Schneeschauer (nicht zur Zeit der Beobachtung): an der Station in der letzen Stunde
+28;Nebel oder Eisnebel (nicht zur Zeit der Beobachtung): an der Station in der letzen Stunde
+29;Gewitter, mit oder ohne Niederschlag (nicht zur Zeit der Beobachtung): an der Station in der letzen Stunde
+30;Staub- oder Sandsturm, in der letzten Stunde schwächer geworden: leicht oder mässig
+31;Staub- oder Sandsturm, in der letzten Stunde keine wesentliche Änderung: leicht oder mässig
+32;Staub- oder Sandsturm, in der letzten Stunde begonnen oder stärker geworden: leicht oder mässig
+33;Staub- oder Sandsturm, in der letzten Stunde schwächer geworden: stark
+34;Staub- oder Sandsturm, in der letzten Stunde keine wesentliche Änderung: stark
+35;Staub- oder Sandsturm, in der letzten Stunde begonnen oder stärker geworden: stark
+36;Schneefegen [bis etwa in Augenhöhe]: leicht oder mässig
+37;Schneefegen [bis etwa in Augenhöhe]: stark
+38;Schneetreiben [bis über Augenhöhe]: leicht oder mässig
+39;Schneetreiben [bis über Augenhöhe]: stark
+40;Nebel oder Eisnebel im Gesichtskreis [bis über Augenhöhe] (zum Beobachtungszeitpunkt): nicht an der Station während der letzten Stunde
+41;Nebel oder Eisnebel (zum Beobachtungszeitpunkt): in Schwaden
+42;Nebel oder Eisnebel, Himmel erkennbar (zum Beobachtungszeitpunkt): in der letzten Stunde leichter geworden
+43;Nebel oder Eisnebel, Himmel nicht erkennbar (zum Beobachtungszeitpunkt): in der letzten Stunde leichter geworden
+44;Nebel oder Eisnebel, Himmel erkennbar (zum Beobachtungszeitpunkt): in der letzten Stunde keine wesentliche Änderung
+45;Nebel oder Eisnebel, Himmel nicht erkennbar (zum Beobachtungszeitpunkt): in der letzten Stunde keine wesentliche Änderung
+46;Nebel oder Eisnebel, Himmel erkennbar (zum Beobachtungszeitpunkt): in der letzten Stunde begonnen oder dichter geworden
+47;Nebel oder Eisnebel, Himmel nicht erkennbar (zum Beobachtungszeitpunkt): in der letzten Stunde begonnen oder dichter geworden
+48;Nebel oder Eisnebel, Himmel erkennbar (zum Beobachtungszeitpunkt): schlägt sich als Raureif, Raueis oder Klareis nieder
+49;Nebel oder Eisnebel, Himmel nicht erkennbar (zum Beobachtungszeitpunkt): schlägt sich als Raureif, Raueis oder Klareis nieder
+50;Sprühregen mit Unterbrechungen: leicht
+51;Sprühregen ohne Unterbrechungen: leicht
+52;Sprühregen mit Unterbrechungen: mässig
+53;Sprühregen ohne Unterbrechungen: mässig
+54;Sprühregen mit Unterbrechungen: stark
+55;Sprühregen ohne Unterbrechungen: stark
+56;Sprühregen, gefrierend (mit Glatteisbildung): leicht
+57;Sprühregen, gefrierend (mit Glatteisbildung): mässig oder stark
+58;Sprühregen mit Regen: leicht
+59;Sprühregen mit Regen: mässig oder stark
+60;Regen mit Unterbrechungen: leicht
+61;Regen ohne Unterbrechungen: leicht
+62;Regen mit Unterbrechungen: mässig
+63;Regen ohne Unterbrechungen: mässig
+64;Regen mit Unterbrechungen: stark
+65;Regen ohne Unterbrechungen: stark
+66;Regen mit oder ohne Sprühregen und/oder Eiskörner, gefrierend (mit Glatteisbildung): leicht
+67;Regen mit oder ohne Sprühregen und/oder Eiskörner, gefrierend (mit Glatteisbildung): mässig oder stark
+68;Regen mit oder ohne Sprühregen und/oder Eiskörner mit Schnee: leicht
+69;Regen mit oder ohne Sprühregen und/oder Eiskörner mit Schnee: mässig oder stark
+70;Schneefall mit Unterbrechungen: leicht
+71;Schneefall ohne Unterbrechungen: leicht
+72;Schneefall mit Unterbrechungen: mässig
+73;Schneefall ohne Unterbrechungen: mässig
+74;Schneefall mit Unterbrechungen: stark
+75;Schneefall ohne Unterbrechungen: stark
+76;Eisnadeln mit oder ohne Nebel (nur in reiner Form)
+77;Schneegriesel mit oder ohne Nebel (nur in reiner Form)
+78;vereinzelte Schneeflocken [Schneesterne] mit oder ohne Nebel
+79;Eiskörner (nur in reiner Form)
+80;Regenschauer: leicht
+81;Regenschauer: mässig oder stark
+82;Regenschauer: sehr stark
+83;Schneeregenschauer: leicht
+84;Schneeregenschauer: mässig oder stark
+85;Schneeschauer: leicht
+86;Schneeschauer: mässig oder stark
+87;Graupelschauer mit oder ohne Regen bzw. Schneeregen: leicht
+88;Graupelschauer mit oder ohne Regen bzw. Schneeregen: mässig oder stark
+89;Hagelschauer mit oder ohne Regen bzw. Schneeregen: leicht
+90;Hagelschauer mit oder ohne Regen bzw. Schneeregen: mässig oder stark
+91;Gewitter (in der letzten Stunde, aber nicht zur Zeit der Beobachtung), Regen (zur Zeit der Beobachtung): leicht
+92;Gewitter (in der letzten Stunde, aber nicht zur Zeit der Beobachtung), Regen (zur Zeit der Beobachtung): mässig oder stark
+93;Gewitter (in der letzten Stunde, aber nicht zur Zeit der Beobachtung), Schnee, Schneeregen, Graupel oder Hagel (zur Zeit der Beobachtung): leicht
+94;Gewitter (in der letzten Stunde, aber nicht zur Zeit der Beobachtung), Schnee, Schneeregen, Graupel oder Hagel (zur Zeit der Beobachtung): mässig oder stark
+95;Gewitter (zur Zeit der Beobachtung an der Station), zusammen mit Regen, Schneeregen oder Schnee (kein Hagel, kein Graupel): leicht oder mässig
+96;Gewitter (zur Zeit der Beobachtung an der Station), zusammen mit Hagel oder Graupel: leicht oder mässig
+97;Gewitter (zur Zeit der Beobachtung an der Station), zusammen mit Regen, Schneeregen oder Schnee (kein Hagel, kein Graupel): stark
+98;Gewitter (zur Zeit der Beobachtung an der Station), zusammen mit Staub- oder Sandsturm
+99;Gewitter (zur Zeit der Beobachtung an der Station), zusammen mit Hagel oder Graupel: stark
+100;bei Bewölkung (> 0/8) zum Beobachtungstermin: keine signifikanten Wettererscheinungen beobachtet
+101;bei Bewölkung (> 0/8) zum Beobachtungstermin: Wolken in Auflösung oder in Rückentwicklung
+102;bei Bewölkung (> 0/8) zum Beobachtungstermin: Bewölkungszustand unverändert
+103;bei Bewölkung (> 0/8) zum Beobachtungstermin: Wolken in Bildung oder in Weiterentwicklung
+104;trockener Dunst oder Rauch oder schwebender Staub (Horizontale Sichtweite >= 1 km)
+105;trockener Dunst oder Rauch oder schwebender Staub (Horizontale Sichtweite <1 km)
+106;nicht belegt
+107;nicht belegt
+108;nicht belegt
+109;nicht belegt
+110;Feuchter Dunst (Horizontale Sichtweite >= 1 km)
+111;Eisnadeln
+112;entfernte Blitze
+113;nicht belegt
+114;nicht belegt
+115;nicht belegt
+116;nicht belegt
+117;nicht belegt
+118;Bö(en)
+119;nicht belegt
+120;Nebel (nicht zum Beobachtungszeitpunkt): an der Station in der letzten Stunde
+121;NIEDERSCHLAG (nicht zum Beobachtungszeitpunkt): an der Station in der letzten Stunde
+122;Sprühregen oder Schneegriesel, nicht gefrierend (nicht zum Beobachtungszeitpunkt): an der Station in der letzten Stunde 
+123;Regen, nicht gefrierend (nicht zum Beobachtungszeitpunkt): an der Station in der letzten Stunde
+124;Schneefall (nicht zum Beobachtungszeitpunkt): an der Station in der letzten Stunde
+125;Sprühregen oder Regen, gefrierend (nicht zum Beobachtungszeitpunkt): an der Station in der letzten Stunde
+126;Gewitter, mit/ohne Niederschlag (nicht zum Beobachtungszeitpunkt): an der Station in der letzten Stunde
+127;SANDFEGEN oder SANDTREIBEN oder SCHNEEFEGEN oder SCHNEETREIBEN
+128;Sandfegen oder Sandtreiben oder Schneefegen , in einzelnen oder Schneetreiben (Horizontale Sichtweite >= 1 km)
+129;Sandfegen oder Sandtreiben oder Schneefegen oder Schneetreiben (Horizontale Sichtweite <1 km)
+130;NEBEL
+131;Nebel oder Eisnebel (zum Beobachtungszeitpunkt): in Schwaden [Nebeltreiben] 
+132;Nebel oder Eisnebel (zum Beobachtungszeitpunkt): in der letzten Stunde leichter geworden
+133;Nebel oder Eisnebel (zum Beobachtungszeitpunkt): in der letzten Stunde keine wesentliche Änderung
+134;Nebel oder Eisnebel (zum Beobachtungszeitpunkt): in der letzten Stunde begonnen oder dichter geworden
+135;Nebel oder Eisnebel (zum Beobachtungszeitpunkt): Nebelfrostablagerungen 
+136;nicht belegt
+137;nicht belegt
+138;nicht belegt
+139;nicht belegt
+140;NIEDERSCHLAG
+141;Niederschlag: leicht oder mässig
+142;Niederschlag: stark
+143;flüssiger Niederschlag: eicht oder mässig
+144;flüssiger Niederschlag: stark
+145;fester Niederschlag: leicht oder mässig
+146;fester Niederschlag: stark
+147;gefrierender Niederschlag: leicht oder mässig
+148;gefrierender Niederschlag: stark
+149;nicht belegt
+150;SPRÜHREGEN
+151;Sprühregen, nicht gefrierend: leicht
+152;Sprühregen, nicht gefrierend: mässig
+153;Sprühregen, nicht gefrierend: stark
+154;Sprühregen, gefrierend: leicht
+155;Sprühregen, gefrierend: mässig
+156;Sprühregen, gefrierend: stark
+157;Sprühregen mit Regen: leicht
+158;Sprühregen mit Regen: mässig oder stark
+159;nicht belegt
+160;REGEN
+161;Regen, nicht gefrierend: leicht
+162;Regen, nicht gefrierend: mässig
+163;Regen, nicht gefrierend: stark
+164;Regen, gefrierend: leicht
+165;Regen, gefrierend: mässig
+166;Regen, gefrierend: stark
+167;Regen und/oder Sprühregen mit Schnee: leicht
+168;Regen und/oder Sprühregen mit Schnee: mässig oder stark
+169;nicht belegt
+170;SCHNEEFALL
+171;Schneefall: leicht
+172;Schneefall: mässig
+173;Schneefall: stark
+174;Eiskörner: leicht
+175;Eiskörner: mässig
+176;Eiskörner: stark
+177;Schneegriesel
+178;Eiskristalle
+179;nicht belegt
+180;SCHAUER oder NIEDERSCHLAG MIT UNTERBRECHUNG
+181;Regenschauer oder Regen mit Unterbrechung: leicht
+182;Regenschauer oder Regen mit Unterbrechung: mässig
+183;Regenschauer oder Regen mit Unterbrechung: stark
+184;Regenschauer oder Regen mit Unterbrechung: sehr stark
+185;Schneeschauer oder Schneefall mit Unterbrechung: leicht
+186;Schneeschauer oder Schneefall mit Unterbrechung: mässig
+187;Schneeschauer oder Schneefall mit Unterbrechung: stark
+188;nicht belegt
+189;Hagel
+190;GEWITTER
+191;Gewitter ohne Niederschlag: leicht oder mässig
+192;Gewitter mit Regen- und/oder Schneeschauer: leicht oder mässig
+193;Gewitter mit Hagel: leicht oder mässig
+194;Gewitter ohne Niederschlag: stark
+195;Gewitter mit Regen- und/oder Schneeschauer: stark
+196;Gewitter mit Hagel: stark
+197;nicht belegt
+198;nicht belegt
+199;Tornado

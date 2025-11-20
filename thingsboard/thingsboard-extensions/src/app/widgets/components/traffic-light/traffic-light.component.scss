@@ -1,0 +1,51 @@
+/**
+ * Copyright © 2023 ThingsBoard, Inc.
+ */
+ 
+ .traffic-light {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+  width: 60px;
+  height: 180px;
+  background-color: #333;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.light {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  background-color: #333;
+  opacity: 0.4;
+}
+
+.light.red {
+  background-color: red;
+}
+
+.light.yellow {
+  background-color: yellow;
+}
+
+.light.green {
+  background-color: green;
+}
+
+.light.red.on {
+  box-shadow: 0 0 15px 5px red;
+}
+
+.light.yellow.on {
+  box-shadow: 0 0 15px 5px yellow;
+}
+
+.light.green.on {
+  box-shadow: 0 0 15px 5px green;
+}
+
+.light.on {
+  opacity: 1;
+}

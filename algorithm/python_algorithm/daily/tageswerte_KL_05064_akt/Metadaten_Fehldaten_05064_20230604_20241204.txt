@@ -1,0 +1,6 @@
+Stations_ID;Stations_Name;Parameter;Von_Datum;Bis_Datum;Gesamt_Fehlwerte;Beschreibung;eor;                                                                                                              
+5064;Tönisvorst;NM;04.06.2023;04.12.2024; - ;NM wurde nicht gemessen.;eor;                                                                                                                              
+5064;Tönisvorst;SHK_TAG;04.06.2023;04.12.2024;153;Gesamt_Messzeitraum;eor;                                                                                                                              
+Stations_ID;Stations_Name;Parameter;Von_Datum;Bis_Datum;Anzahl_Fehlwerte;Beschreibung;eor;                                                                                                              
+5064;Tönisvorst;SHK_TAG;01.05.2024;30.09.2024;153;Automat: Sensor von Mai bis September nicht in Betrieb;eor;                                                                                           
+generiert: 05.12.2024 --  Deutscher Wetterdienst  --                                                                                                                                                    

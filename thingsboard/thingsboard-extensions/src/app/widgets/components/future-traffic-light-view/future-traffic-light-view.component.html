@@ -1,0 +1,15 @@
+<!--
+
+    Copyright © 2023 ThingsBoard, Inc.
+
+-->
+
+<div fxFlex fxLayout="row" fxLayoutAlign="center stretch">
+    <traffic-light
+        *ngFor="let light of trafficLightData; let i = index"
+        [thresholdGreenYellow]="light.thresholdGreenYellow"
+        [thresholdYellowRed]="light.thresholdYellowRed"
+        [value]="light.value"
+    ></traffic-light>
+    <rest-salt></rest-salt>
+</div>

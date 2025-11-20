@@ -1,0 +1,18 @@
+Stations_ID;Stations_Name;Parameter;Von_Datum;Bis_Datum;Anzahl_Fehlwerte;Beschreibung;eor;                                                                                                              
+1078;Düsseldorf;PM;11.05.2024;13.05.2024;3;;eor;                                                                                                                                                        
+1078;Düsseldorf;FM;11.05.2024;12.05.2024;2;;eor;                                                                                                                                                        
+1078;Düsseldorf;FM;06.06.2024;06.06.2024;1;;eor;                                                                                                                                                        
+1078;Düsseldorf;FM;12.06.2024;12.06.2024;1;;eor;                                                                                                                                                        
+1078;Düsseldorf;FM;08.08.2024;08.08.2024;1;;eor;                                                                                                                                                        
+1078;Düsseldorf;FM;04.11.2024;04.11.2024;1;;eor;                                                                                                                                                        
+1078;Düsseldorf;FX;12.06.2023;12.06.2023;1;;eor;                                                                                                                                                        
+1078;Düsseldorf;FX;11.05.2024;12.05.2024;2;;eor;                                                                                                                                                        
+1078;Düsseldorf;FX;12.06.2024;12.06.2024;1;;eor;                                                                                                                                                        
+1078;Düsseldorf;FX;08.08.2024;08.08.2024;1;;eor;                                                                                                                                                        
+1078;Düsseldorf;FX;29.08.2024;29.08.2024;1;;eor;                                                                                                                                                        
+1078;Düsseldorf;UPM;17.06.2023;18.06.2023;2;;eor;                                                                                                                                                       
+1078;Düsseldorf;UPM;11.05.2024;13.05.2024;3;;eor;                                                                                                                                                       
+1078;Düsseldorf;VPM;17.06.2023;18.06.2023;2;;eor;                                                                                                                                                       
+1078;Düsseldorf;VPM;11.05.2024;13.05.2024;3;;eor;                                                                                                                                                       
+1078;Düsseldorf;NM;11.05.2024;12.05.2024;2;;eor;                                                                                                                                                        
+generiert: 05.12.2024 --  Deutscher Wetterdienst  --                                                                                                                                                    

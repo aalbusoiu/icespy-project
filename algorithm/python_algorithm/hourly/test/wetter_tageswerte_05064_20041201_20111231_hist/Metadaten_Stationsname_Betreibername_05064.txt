@@ -1,0 +1,6 @@
+Stations_ID;Stationsname;Von_Datum;Bis_Datum
+  5064;Tönisvorst;20040407;
+
+Stations_ID;Betreibername;Von_Datum;Bis_Datum
+  5064;DWD;20040407;
+generiert: 03.04.2024 --  Deutscher Wetterdienst  --

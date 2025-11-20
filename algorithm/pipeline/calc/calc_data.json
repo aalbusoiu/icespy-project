@@ -1,0 +1,16 @@
+{
+    "sensor_data": {
+        "preci": 0.1,
+        "sunshine": 0.0,
+        "dew_mean": -1.5,
+        "dew_min": -2.0,
+        "dew_max": -1.0,
+        "temp_mean": -1.0,
+        "temp_min": -1.5,
+        "temp_max": -0.5,
+        "humi_mean": 85.0,
+        "humi_min": 80.0,
+        "humi_max": 90.0,
+        "ground_temp": -1.0
+    }
+}

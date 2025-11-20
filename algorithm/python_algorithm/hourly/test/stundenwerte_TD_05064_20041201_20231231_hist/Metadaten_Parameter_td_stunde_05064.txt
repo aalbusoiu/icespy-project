@@ -1,0 +1,5 @@
+Stations_ID;Von_Datum;Bis_Datum;Stationsname;Parameter;Parameterbeschreibung;Einheit;Datenquelle (Strukturversion=SV);Zusatz-Info;Besonderheiten;Literaturhinweis;eor;
+5064;20041201;20240402;Tönisvorst;TD;Taupunktstemperatur;°C;Daten aus SYNOP-Meldungen (FM 12 ab 01.04.2001 mit neuen nationalen Schlüsselgruppen);in UTC;;;eor;
+5064;20041201;20240402;Tönisvorst;TT;Temperatur der Luft in 2m Hoehe;°C;Daten aus SYNOP-Meldungen (FM 12 ab 01.04.2001 mit neuen nationalen Schlüsselgruppen);in UTC;;;eor;
+Legende: FT  = Folgetag; GZ = Gesetzliche Zeit
+generiert: 03.04.2024 --  Deutscher Wetterdienst  --
